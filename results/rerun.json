@@ -1,0 +1,35 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, Python 3.13.14), no new build; bytecode writes off (python -B and PYTHONDONTWRITEBYTECODE=1) and existing __pycache__ files bypassed (PYTHONPYCACHEPREFIX set to a folder that was never created); the runner rebuilds the visual-id map from the pinned zip and reads no package cache",
+ "commands": [
+  "cd <root>/toolkit && python3 -m prt heavy -- sh -c 'cd <pkg> && PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=\"$PWD/private/no-pycache\" environment/.venv/bin/python -B scripts/receipt.py results/extension/receipt-run-2.json.gz -- environment/.venv/bin/python -B scripts/run_extension.py ../../cache/datasets/arqmath3-task2 run-2'",
+  "python3 validate/compare_rerun.py run-1 run-2 results/rerun.json"
+ ],
+ "runs": {
+  "run-1": {
+   "extension.json": "2a9e2897683831c58c0e3318d6f5f86ebc7c45c6f9bce9ef7477a46911c37a8a",
+   "seconds": 32.1,
+   "receipt_seconds": 33.843
+  },
+  "run-2": {
+   "extension.json": "34342bc42e6719b4006d6da92a83a0fa43c5549015a89b51a2986cc73d365459",
+   "seconds": 32.4,
+   "receipt_seconds": 35.035
+  }
+ },
+ "compared": [
+  "extension.json: every field except seconds (primary, mechanism, secondary, cohort_topics, teams, seed, n_boot, visual_id_conflicts, evidence)",
+  "progress.jsonl: every step and its fields except t",
+  "receipt: returncode, timed_out, stdout, stderr"
+ ],
+ "excluded_fields": [
+  "extension.json seconds",
+  "progress.jsonl t",
+  "receipt seconds"
+ ],
+ "tolerances": {
+  "all compared fields": "exact (PROTOCOL.md, Rerun tolerance)"
+ },
+ "matched": true,
+ "differences": []
+}

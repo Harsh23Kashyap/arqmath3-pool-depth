@@ -1,0 +1,9 @@
+{
+ "slug": "arqmath3-pool-depth",
+ "institution": "RIT",
+ "area": "information retrieval evaluation: pool depth and unjudged formulae in math formula search",
+ "accent": "#a82466",
+ "type_pairing": "STIX Two Text headings and text / Menlo run names, ranks and figures (system stacks)",
+ "archetype": "assessment pool sheet split: question, our finding and the primary-run control beside one saved run pair's judged-rank strips, then the paper half beside our half under setting-named headings, then a run bench with team list, run ledger, compare picker, step-through and export around one interval chart of D against the 0.05 threshold, then closed disclosures",
+ "signature": "pool line: an ink rule drawn between rank 25 and rank 26 across every run's judged-rank strip (ranks 16 to 25 as 10 cells, ranks 26 to 50 as 25 cells, fill width equal to the judged fraction), marking where primary-run judging stopped"
+}

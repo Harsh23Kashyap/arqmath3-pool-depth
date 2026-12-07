@@ -1,0 +1,176 @@
+/* Pool sheet: neutral paper and surfaces, one ink accent for the pool line, the D interval, the selected team and links. */
+:root {
+  --paper: #f6f6f3;
+  --surface: #ffffff;
+  --text: #1d2125;
+  --text-2: #444a51;
+  --muted: #5a6068;
+  --accent: #a82466;
+  --on-accent: #ffffff;
+  --outline: #80858c;
+  --fill: #1d2125;
+  --hair: rgba(29, 33, 37, 0.12);
+  --serif: "STIX Two Text", "Times New Roman", Times, serif;
+  --mono: Menlo, ui-monospace, "SF Mono", monospace;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161719;
+    --surface: #1f2124;
+    --text: #ebeae6;
+    --text-2: #c3c2bd;
+    --muted: #a5a49f;
+    --accent: #f08cb3;
+    --on-accent: #161719;
+    --outline: #7a7e84;
+    --fill: #ebeae6;
+    --hair: rgba(235, 234, 230, 0.14);
+  }
+}
+
+[hidden] { display: none !important; }
+
+html { background: var(--paper); color: var(--text); font-family: var(--serif); line-height: 1.6; }
+body { font-size: 1.0625rem; }
+::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+.skip { background: var(--surface); color: var(--text); border: 1px solid var(--outline); border-radius: 8px; }
+
+.masthead, main, footer { max-width: 76rem; margin-inline: auto; padding-inline: 1.5rem; }
+.masthead { padding-block: 1rem; border-bottom: 1px solid var(--hair); }
+.wordmark { margin: 0; font-size: 1rem; color: var(--text-2); }
+main { min-height: 100vh; padding-bottom: 4rem; }
+#status { margin: 1rem 0 0; font-size: 0.8125rem; color: var(--muted); font-family: var(--mono); }
+#error { margin-top: 2rem; max-width: 68ch; }
+
+h1, h2, h3 { font-weight: 500; line-height: 1.2; margin: 0 0 0.5rem; }
+h1 { font-size: 2rem; margin-top: 1.5rem; }
+h2 { font-size: 1.5625rem; margin-top: 3rem; }
+h3 { font-size: 1.25rem; margin-top: 2rem; }
+p { margin: 0 0 1rem; max-width: 68ch; }
+.muted { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+button, select, .action {
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  padding: 0 1rem;
+  cursor: pointer;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out;
+}
+.action { display: inline-flex; align-items: center; min-height: 44px; border-color: var(--accent); color: var(--accent); text-decoration: none; }
+#export { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+@media (hover: hover) and (pointer: fine) {
+  button:hover, .action:hover { background: var(--paper); }
+  #export:hover { background: var(--accent); filter: brightness(0.94); }
+}
+
+/* First screen: question and finding beside the saved run pair. */
+.lead { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); align-items: center; padding-top: 1rem; }
+.lead h2 { font-size: 1.25rem; margin-top: 1.5rem; }
+.lede { font-size: 1.25rem; color: var(--text-2); }
+.lead-example { margin: 0; padding: 1.5rem; background: var(--surface); border: 1px solid var(--hair); border-radius: 12px; }
+.lead-example h2 { margin-top: 0; }
+figcaption { font-size: 0.8125rem; color: var(--muted); max-width: 68ch; }
+
+/* Judged-rank strips: ranks 16 to 25 as 10 cells, the pool line, ranks 26 to 50 as 25 cells. */
+.strips { display: grid; gap: 1.5rem; margin: 1rem 0; }
+.strip-block { min-width: 0; }
+.strip-head { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; align-items: baseline; margin: 0 0 0.5rem; }
+.run-name { font-family: var(--mono); font-size: 0.9375rem; overflow-wrap: anywhere; }
+.role { font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); }
+.strip-block { container: strip / inline-size; }
+.strip { display: flex; align-items: flex-start; }
+.win-group { min-width: 0; }
+.win-group.a { flex: 10 1 0; }
+.win-group.b { flex: 25 1 0; }
+.win { position: relative; height: 1.25rem; border: 1px solid var(--outline); overflow: hidden; }
+.win::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to right, var(--outline) 1px, transparent 1px) 0 0 / 10% 100%; }
+.win-group.b .win::after { background-size: 4% 100%; }
+.fill { position: absolute; inset: 0 auto 0 0; background: var(--fill); }
+.pool-line { flex: 0 0 3px; height: 2rem; margin: -0.375rem 0.25rem 0; background: var(--accent); }
+.ranks { display: flex; justify-content: space-between; gap: 0.5rem; font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); margin-top: 0.25rem; }
+/* Narrow strips (small screens or large text) put the two windows one above the other, each with its own rank labels. */
+@container strip (max-width: 20em) {
+  .strip { flex-direction: column; align-items: stretch; }
+  .win-group.a, .win-group.b { flex: none; }
+  .pool-line { flex: none; height: 3px; margin: 0.5rem 0; }
+}
+.facts { margin: 0.5rem 0 0; font-size: 0.9375rem; }
+.facts dt { color: var(--text-2); }
+.facts dd { margin: 0; }
+
+/* The paper half beside our half. */
+.halves { display: grid; gap: 0 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); margin-top: 2rem; }
+.half { min-width: 0; }
+.half h2 { padding-top: 1rem; border-top: 1px solid var(--hair); }
+
+/* Run bench. */
+.bench { margin-top: 4rem; padding: 0 1.5rem 1.5rem; background: var(--surface); border: 1px solid var(--hair); border-radius: 16px; }
+.bench > h2 { padding-top: 1.5rem; margin-top: 0; }
+.bench-grid { display: flex; flex-wrap: wrap; gap: 2rem; }
+.bench-main { flex: 2 1 30rem; min-width: 0; }
+.bench-side { flex: 1 1 20rem; min-width: 0; }
+.teams { border: 0; padding: 0; margin: 1rem 0 0; min-width: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.teams legend { padding: 0; margin-bottom: 0.5rem; color: var(--text-2); }
+.team { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; max-width: 100%; min-height: 44px; padding: 0.25rem 0.75rem; border: 1px solid var(--hair); border-radius: 8px; cursor: pointer; }
+.team input { min-height: auto; margin: 0; accent-color: var(--accent); }
+.team > span { min-width: 0; overflow-wrap: anywhere; }
+.team:has(input:checked) { border-color: var(--accent); font-weight: 500; }
+.play { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 1rem; }
+.play p { margin: 0; font-family: var(--mono); font-size: 0.8125rem; }
+.ledger { list-style: none; padding: 0; margin: 0; }
+.ledger li { padding: 1rem 0; border-top: 1px solid var(--hair); }
+.ledger li.primary .run-name { font-weight: 500; }
+.compare { margin-top: 1rem; }
+.compare h3 { margin-top: 0; }
+.compare label { display: block; color: var(--text-2); margin-bottom: 0.25rem; }
+.compare select { width: 100%; max-width: 100%; font-family: var(--mono); }
+#compare-result { margin: 1rem 0; }
+.cmp-caption { color: var(--text-2); font-size: 0.9375rem; }
+.cmp-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0.75rem; }
+.cmp-card { padding: 0.75rem; border: 1px solid var(--hair); border-radius: 8px; min-width: 0; }
+.cmp-card.primary .run-name { font-weight: 500; }
+.cmp-card .pair-list { grid-template-columns: minmax(0, 1fr); }
+#export-status { font-family: var(--mono); font-size: 0.8125rem; overflow-wrap: anywhere; margin-top: 0.5rem; }
+
+/* The one measured chart. */
+.chart { margin: 2rem 0 0; }
+.chart-row { margin-bottom: 1rem; }
+.chart-label { margin: 0 0 0.25rem; font-size: 0.9375rem; }
+.track { position: relative; height: 2rem; border-bottom: 1px solid var(--hair); }
+.rule { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1px solid var(--text-2); }
+.rule.limit { border-left: 2px dashed var(--text-2); }
+.interval { position: absolute; top: 0.75rem; height: 0.5rem; background: var(--outline); }
+.interval.lead { background: var(--accent); }
+.tick { position: absolute; top: 0.25rem; bottom: 0.25rem; width: 3px; margin-left: -1.5px; background: var(--text); }
+.tick.lead { background: var(--accent); }
+.axis { position: relative; height: 1.75rem; font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); }
+.axis span { position: absolute; top: 0.25rem; white-space: nowrap; }
+.axis-zero { transform: translateX(-50%); }
+.axis-limit { transform: translateX(-100%); padding-right: 0.25rem; }
+
+/* Closed disclosures. */
+.more { margin-top: 2rem; }
+details { border-top: 1px solid var(--hair); padding: 0.25rem 0; }
+details:last-of-type { border-bottom: 1px solid var(--hair); }
+summary { display: list-item; padding-block: 0.5rem; cursor: pointer; font-size: 1.25rem; }
+details p, details ul { margin-top: 0.5rem; }
+.sources { padding-left: 1.25rem; max-width: 68ch; }
+.sources li { margin-bottom: 0.5rem; }
+
+footer { padding-block: 2rem; border-top: 1px solid var(--hair); font-size: 0.9375rem; color: var(--muted); }
+footer p { margin: 0 0 0.5rem; }
+
+@media (max-width: 40rem) {
+  .masthead, main, footer { padding-inline: 1rem; }
+  h1 { font-size: 1.5625rem; }
+  h2 { font-size: 1.25rem; }
+  .lede { font-size: 1.0625rem; }
+  .bench { padding: 0 1rem 1rem; }
+  .lead-example { padding: 1rem; }
+}

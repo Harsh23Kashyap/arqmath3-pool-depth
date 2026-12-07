@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["arqmath3-pool-prefs"],
+  "steps": [
+    {"name": "choose approach0", "actions": [{"click": "[data-team=approach0]"}], "expect": [{"text": ["#ledger-title", "approach0: the primary run"]}, {"count": ["#ledger li", 5]}]},
+    {"name": "choose MathDowsers", "actions": [{"click": "[data-team=MathDowsers]"}], "expect": [{"text": ["#ledger-title", "MathDowsers: the primary run"]}, {"count": ["#ledger li", 3]}]},
+    {"name": "choose DPRL and compare MathAMR", "actions": [{"click": "[data-team=DPRL]"}, {"select": ["#compare", "MathAMR"]}], "expect": [{"text": ["#compare-result", "TangentCFT2ED against MathAMR"]}, {"text": ["#compare-result", "0\\.1560"]}]},
+    {"name": "open methods", "actions": [{"click": "#methods summary"}], "expect": [{"visible": "#methods p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-team=DPRL]"}, {"select": ["#compare", "MathAMR"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 5
+}

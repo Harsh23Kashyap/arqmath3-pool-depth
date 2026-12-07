@@ -1,0 +1,56 @@
+{
+ "n_dev": 19,
+ "teams": [
+  "approach0",
+  "DPRL",
+  "MathDowsers"
+ ],
+ "D_dev": 0.0273,
+ "D_dev_se": 0.0045,
+ "D_dev_ci": [
+  0.0192,
+  0.0367
+ ],
+ "per_team_delta_share": {
+  "approach0": 0.0201,
+  "DPRL": 0.061,
+  "MathDowsers": 0.0007
+ },
+ "mechanism_dev": {
+  "dJ_16_25": 0.3263,
+  "dJ_26_50": 0.0142,
+  "contrast": 0.3121
+ },
+ "per_run_judged_16_25": {
+  "DPRL-Task2-CFT-auto-math-A.tsv": 0.437,
+  "DPRL-Task2-CFTED-auto-math-P.tsv": 1.0,
+  "DPRL-Task2-LTR-auto-math-A.tsv": 0.558,
+  "DPRL-Task2-MathAMR-auto-both-A.tsv": 0.168,
+  "DPRL-Task2-RRAMRCFTED-auto-both-A.tsv": 0.711,
+  "MathDowsers-task2-L8-auto-math-P.tsv": 0.995,
+  "MathDowsers-task2-latex_L8_a035-auto-math-A.tsv": 0.874,
+  "MathDowsers-task2-latex_L8_a040-auto-math-A.tsv": 0.884,
+  "approach0-task2-a0-manual-math-A.tsv": 0.479,
+  "approach0-task2-fusion02_ctx-auto-both-A.tsv": 0.568,
+  "approach0-task2-fusion_alpha02-manual-both-A.tsv": 0.737,
+  "approach0-task2-fusion_alpha03-manual-both-A.tsv": 0.847,
+  "approach0-task2-fusion_alpha05-manual-both-P.tsv": 0.989
+ },
+ "per_run_share": {
+  "DPRL-Task2-CFT-auto-math-A.tsv": 0.108,
+  "DPRL-Task2-CFTED-auto-math-P.tsv": 0.0546,
+  "DPRL-Task2-LTR-auto-math-A.tsv": 0.072,
+  "DPRL-Task2-MathAMR-auto-both-A.tsv": 0.1882,
+  "DPRL-Task2-RRAMRCFTED-auto-both-A.tsv": 0.0945,
+  "MathDowsers-task2-L8-auto-math-P.tsv": 0.0745,
+  "MathDowsers-task2-latex_L8_a035-auto-math-A.tsv": 0.0748,
+  "MathDowsers-task2-latex_L8_a040-auto-math-A.tsv": 0.0756,
+  "approach0-task2-a0-manual-math-A.tsv": 0.0924,
+  "approach0-task2-fusion02_ctx-auto-both-A.tsv": 0.0899,
+  "approach0-task2-fusion_alpha02-manual-both-A.tsv": 0.0853,
+  "approach0-task2-fusion_alpha03-manual-both-A.tsv": 0.0767,
+  "approach0-task2-fusion_alpha05-manual-both-P.tsv": 0.066
+ },
+ "precision_half_width": 0.02,
+ "topics_needed_endpoint": 4
+}

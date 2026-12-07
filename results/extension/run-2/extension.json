@@ -1,0 +1,491 @@
+{
+ "evidence": "actual local execution",
+ "cohort_topics": [
+  "B.302",
+  "B.304",
+  "B.310",
+  "B.315",
+  "B.318",
+  "B.319",
+  "B.326",
+  "B.331",
+  "B.338",
+  "B.342",
+  "B.353",
+  "B.354",
+  "B.355",
+  "B.359",
+  "B.360",
+  "B.364",
+  "B.366",
+  "B.367",
+  "B.368",
+  "B.376",
+  "B.381",
+  "B.384",
+  "B.390",
+  "B.396",
+  "B.398"
+ ],
+ "n_cohort": 25,
+ "teams": [
+  "approach0",
+  "DPRL",
+  "MathDowsers"
+ ],
+ "n_boot": 10000,
+ "seed": 20261202,
+ "primary": {
+  "D": 0.0217,
+  "ci95": [
+   0.0164,
+   0.0275
+  ],
+  "se": 0.0028,
+  "per_team": {
+   "approach0": 0.0219,
+   "DPRL": 0.0426,
+   "MathDowsers": 0.0006
+  },
+  "call": "supported, below the 0.05 threshold",
+  "discordant_topics": 25,
+  "discordant_floor_met": true
+ },
+ "mechanism": {
+  "dJ_16_25": 0.3327,
+  "dJ_26_50": 0.0056,
+  "contrast": 0.3271,
+  "contrast_ci95": [
+   0.2783,
+   0.3783
+  ],
+  "pool_depth_signature": true
+ },
+ "secondary": {
+  "earlier_rule_call": "tie",
+  "with_xyphoc": {
+   "D": -0.0,
+   "ci95": [
+    -0.0113,
+    0.0106
+   ],
+   "per_team": {
+    "approach0": 0.0219,
+    "DPRL": 0.0426,
+    "MathDowsers": 0.0006,
+    "XYPhoc": -0.0652
+   }
+  },
+  "per_run_share": {
+   "Baseline-task2-TangentS-auto-math-p.tsv": 0.1015,
+   "DPRL-Task2-CFT-auto-math-A.tsv": 0.1226,
+   "DPRL-Task2-CFTED-auto-math-P.tsv": 0.0647,
+   "DPRL-Task2-LTR-auto-math-A.tsv": 0.0672,
+   "DPRL-Task2-MathAMR-auto-both-A.tsv": 0.1575,
+   "DPRL-Task2-RRAMRCFTED-auto-both-A.tsv": 0.0821,
+   "JU_NITS-task2-formulaL-auto-formula-P.tsv": 0.1651,
+   "JU_NITS-task2-formulaO-auto-formula-A.tsv": 0.1591,
+   "JU_NITS-task2-formulaS-auto-formula-A.tsv": 0.1351,
+   "MathDowsers-task2-L8-auto-math-P.tsv": 0.0708,
+   "MathDowsers-task2-latex_L8_a035-auto-math-A.tsv": 0.071,
+   "MathDowsers-task2-latex_L8_a040-auto-math-A.tsv": 0.0717,
+   "XYPhoc-task2-xy5-auto-math-a-2022.tsv": 0.195,
+   "XYPhoc-task2-xy5IDF-auto-math-a-2022.tsv": 0.2469,
+   "XYPhoc-task2-xy7o4-auto-math-a-2022.tsv": 0.1685,
+   "approach0-task2-a0-manual-math-A.tsv": 0.0923,
+   "approach0-task2-fusion02_ctx-auto-both-A.tsv": 0.0818,
+   "approach0-task2-fusion_alpha02-manual-both-A.tsv": 0.0943,
+   "approach0-task2-fusion_alpha03-manual-both-A.tsv": 0.0826,
+   "approach0-task2-fusion_alpha05-manual-both-P.tsv": 0.0658
+  },
+  "per_run_judged_16_25": {
+   "Baseline-task2-TangentS-auto-math-p.tsv": 0.836,
+   "DPRL-Task2-CFT-auto-math-A.tsv": 0.408,
+   "DPRL-Task2-CFTED-auto-math-P.tsv": 1.0,
+   "DPRL-Task2-LTR-auto-math-A.tsv": 0.544,
+   "DPRL-Task2-MathAMR-auto-both-A.tsv": 0.156,
+   "DPRL-Task2-RRAMRCFTED-auto-both-A.tsv": 0.856,
+   "JU_NITS-task2-formulaL-auto-formula-P.tsv": 0.844,
+   "JU_NITS-task2-formulaO-auto-formula-A.tsv": 0.156,
+   "JU_NITS-task2-formulaS-auto-formula-A.tsv": 0.196,
+   "MathDowsers-task2-L8-auto-math-P.tsv": 0.988,
+   "MathDowsers-task2-latex_L8_a035-auto-math-A.tsv": 0.896,
+   "MathDowsers-task2-latex_L8_a040-auto-math-A.tsv": 0.896,
+   "XYPhoc-task2-xy5-auto-math-a-2022.tsv": 0.1182,
+   "XYPhoc-task2-xy5IDF-auto-math-a-2022.tsv": 0.1958,
+   "XYPhoc-task2-xy7o4-auto-math-a-2022.tsv": 0.256,
+   "approach0-task2-a0-manual-math-A.tsv": 0.508,
+   "approach0-task2-fusion02_ctx-auto-both-A.tsv": 0.536,
+   "approach0-task2-fusion_alpha02-manual-both-A.tsv": 0.64,
+   "approach0-task2-fusion_alpha03-manual-both-A.tsv": 0.696,
+   "approach0-task2-fusion_alpha05-manual-both-P.tsv": 0.992
+  },
+  "per_run_judged_26_50": {
+   "Baseline-task2-TangentS-auto-math-p.tsv": 0.3168,
+   "DPRL-Task2-CFT-auto-math-A.tsv": 0.2032,
+   "DPRL-Task2-CFTED-auto-math-P.tsv": 0.3312,
+   "DPRL-Task2-LTR-auto-math-A.tsv": 0.2896,
+   "DPRL-Task2-MathAMR-auto-both-A.tsv": 0.0928,
+   "DPRL-Task2-RRAMRCFTED-auto-both-A.tsv": 0.5232,
+   "JU_NITS-task2-formulaL-auto-formula-P.tsv": 0.2001,
+   "JU_NITS-task2-formulaO-auto-formula-A.tsv": 0.0,
+   "JU_NITS-task2-formulaS-auto-formula-A.tsv": 0.0,
+   "MathDowsers-task2-L8-auto-math-P.tsv": 0.28,
+   "MathDowsers-task2-latex_L8_a035-auto-math-A.tsv": 0.3392,
+   "MathDowsers-task2-latex_L8_a040-auto-math-A.tsv": 0.336,
+   "XYPhoc-task2-xy5-auto-math-a-2022.tsv": 0.1079,
+   "XYPhoc-task2-xy5IDF-auto-math-a-2022.tsv": 0.1072,
+   "XYPhoc-task2-xy7o4-auto-math-a-2022.tsv": 0.1717,
+   "approach0-task2-a0-manual-math-A.tsv": 0.2032,
+   "approach0-task2-fusion02_ctx-auto-both-A.tsv": 0.2048,
+   "approach0-task2-fusion_alpha02-manual-both-A.tsv": 0.2128,
+   "approach0-task2-fusion_alpha03-manual-both-A.tsv": 0.2576,
+   "approach0-task2-fusion_alpha05-manual-both-P.tsv": 0.24
+  },
+  "paper_ordering_on_cohort": {
+   "fusion_alph05 > TangentCFT2ED": {
+    "mean_diff": -0.016,
+    "ci95": [
+     -0.0776,
+     0.0447
+    ]
+   },
+   "TangentCFT2ED > Tangent-S": {
+    "mean_diff": 0.1692,
+    "ci95": [
+     0.1052,
+     0.2328
+    ]
+   }
+  },
+  "kendall_tau_ndcg_prime_vs_ndcg0": {
+   "tau": 0.9684,
+   "p": 1.2487144939622356e-15
+  },
+  "table4_all_76_topics": {
+   "Tangent-S": {
+    "file": "Baseline-task2-TangentS-auto-math-p.tsv",
+    "reported": [
+     0.54,
+     0.336,
+     0.511
+    ],
+    "ours": [
+     0.539744,
+     0.336338,
+     0.510526
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "fusion_alph05": {
+    "file": "approach0-task2-fusion_alpha05-manual-both-P.tsv",
+    "reported": [
+     0.72,
+     0.568,
+     0.688
+    ],
+    "ours": [
+     0.720303,
+     0.568397,
+     0.688158
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "fusion_alph03": {
+    "file": "approach0-task2-fusion_alpha03-manual-both-A.tsv",
+    "reported": [
+     0.72,
+     0.565,
+     0.665
+    ],
+    "ours": [
+     0.7195,
+     0.565383,
+     0.664474
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "fusion_alph02": {
+    "file": "approach0-task2-fusion_alpha02-manual-both-A.tsv",
+    "reported": [
+     0.715,
+     0.558,
+     0.659
+    ],
+    "ours": [
+     0.714549,
+     0.558449,
+     0.659211
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "a0": {
+    "file": "approach0-task2-a0-manual-math-A.tsv",
+    "reported": [
+     0.639,
+     0.501,
+     0.615
+    ],
+    "ours": [
+     0.639366,
+     0.500651,
+     0.614474
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "fusion02_ctx": {
+    "file": "approach0-task2-fusion02_ctx-auto-both-A.tsv",
+    "reported": [
+     0.631,
+     0.49,
+     0.611
+    ],
+    "ours": [
+     0.631144,
+     0.489805,
+     0.610526
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "TangentCFT2ED": {
+    "file": "DPRL-Task2-CFTED-auto-math-P.tsv",
+    "reported": [
+     0.694,
+     0.48,
+     0.611
+    ],
+    "ours": [
+     0.694106,
+     0.480016,
+     0.610526
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "TangentCFT2": {
+    "file": "DPRL-Task2-CFT-auto-math-A.tsv",
+    "reported": [
+     0.641,
+     0.419,
+     0.534
+    ],
+    "ours": [
+     0.641177,
+     0.418756,
+     0.534211
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "T-CFT2TED+MathAMR": {
+    "file": "DPRL-Task2-RRAMRCFTED-auto-both-A.tsv",
+    "reported": [
+     0.64,
+     0.388,
+     0.478
+    ],
+    "ours": [
+     0.639748,
+     0.388361,
+     0.477632
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "LTR": {
+    "file": "DPRL-Task2-LTR-auto-math-A.tsv",
+    "reported": [
+     0.575,
+     0.377,
+     0.566
+    ],
+    "ours": [
+     0.574456,
+     0.37681,
+     0.565789
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "MathAMR": {
+    "file": "DPRL-Task2-MathAMR-auto-both-A.tsv",
+    "reported": [
+     0.316,
+     0.16,
+     0.253
+    ],
+    "ours": [
+     0.316037,
+     0.160365,
+     0.252632
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "latex_L8_a040": {
+    "file": "MathDowsers-task2-latex_L8_a040-auto-math-A.tsv",
+    "reported": [
+     0.64,
+     0.451,
+     0.549
+    ],
+    "ours": [
+     0.640302,
+     0.450698,
+     0.548684
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "latex_L8_a035": {
+    "file": "MathDowsers-task2-latex_L8_a035-auto-math-A.tsv",
+    "reported": [
+     0.64,
+     0.45,
+     0.549
+    ],
+    "ours": [
+     0.639767,
+     0.450372,
+     0.548684
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "L8": {
+    "file": "MathDowsers-task2-L8-auto-math-P.tsv",
+    "reported": [
+     0.633,
+     0.445,
+     0.549
+    ],
+    "ours": [
+     0.632758,
+     0.445326,
+     0.548684
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "xy7o4": {
+    "file": "XYPhoc-task2-xy7o4-auto-math-a-2022.tsv",
+    "reported": [
+     0.472,
+     0.309,
+     0.563
+    ],
+    "ours": [
+     0.47191,
+     0.309124,
+     0.563158
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "xy5": {
+    "file": "XYPhoc-task2-xy5-auto-math-a-2022.tsv",
+    "reported": [
+     0.369,
+     0.211,
+     0.518
+    ],
+    "ours": [
+     0.368706,
+     0.211022,
+     0.518182
+    ],
+    "within_0.001": true,
+    "topics": 66,
+    "missing_formula_ids": 0
+   },
+   "xy5IDF": {
+    "file": "XYPhoc-task2-xy5IDF-auto-math-a-2022.tsv",
+    "reported": [
+     0.322,
+     0.18,
+     0.461
+    ],
+    "ours": [
+     0.322153,
+     0.180052,
+     0.460811
+    ],
+    "within_0.001": true,
+    "topics": 74,
+    "missing_formula_ids": 0
+   },
+   "formulaL": {
+    "file": "JU_NITS-task2-formulaL-auto-formula-P.tsv",
+    "reported": [
+     0.161,
+     0.059,
+     0.125
+    ],
+    "ours": [
+     0.161239,
+     0.058874,
+     0.125
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "formulaO": {
+    "file": "JU_NITS-task2-formulaO-auto-formula-A.tsv",
+    "reported": [
+     0.016,
+     0.008,
+     0.001
+    ],
+    "ours": [
+     0.015477,
+     0.007524,
+     0.001316
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   },
+   "formulaS": {
+    "file": "JU_NITS-task2-formulaS-auto-formula-A.tsv",
+    "reported": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "ours": [
+     0.000302,
+     0.0,
+     0.0
+    ],
+    "within_0.001": true,
+    "topics": 76,
+    "missing_formula_ids": 0
+   }
+  },
+  "table4_within_0.001": 20
+ },
+ "visual_id_conflicts": 0,
+ "seconds": 32.4
+}

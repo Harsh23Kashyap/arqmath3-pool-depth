@@ -1,0 +1,13 @@
+[project]
+name = "arqmath3-task2-rescore"
+version = "0.1.0"
+description = "Re-scoring of the released ARQMath-3 Task 2 runs"
+requires-python = "==3.13.*"
+dependencies = [
+    "pytrec-eval-terrier==0.5.11",
+    "numpy==2.3.5",
+    "pytest==8.3.3",
+]
+
+[tool.uv]
+package = false

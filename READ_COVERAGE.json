@@ -1,0 +1,62 @@
+{
+  "paper": {
+    "title": "Overview of ARQMath-3 (2022): Third CLEF Lab on Answer Retrieval for Questions on Math (Working Notes Version)",
+    "version": "CEUR-WS Vol-3180 paper-01, PDF created 2022-07-03",
+    "url": "https://ceur-ws.org/Vol-3180/paper-01.pdf",
+    "pdf_sha256": "0806c37536e1632b7d36a816cb06e7a94a345b565dc9aac0e6da50b3174027ca"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 The ARQMath Stack Exchange Collection",
+    "4.2 Participant Runs, with Table 1",
+    "4.4 Relevance Assessment, Table 2 and the relevance definition paragraph",
+    "4.5 Assessment results and post assessment (page 11)",
+    "4.6 Evaluation Measures",
+    "4.7 Results (page 12)",
+    "5 Task 2: Formula Search, sections 5.1 to 5.6",
+    "7 Conclusion and acknowledgements",
+    "Table 4 (page 25)"
+  ],
+  "pages_total": 27,
+  "pages_read": 14,
+  "pages_skimmed": 13,
+  "pages_read_list": [1, 2, 3, 4, 7, 9, 11, 12, 13, 14, 15, 16, 22, 25],
+  "pages_skimmed_list": [5, 6, 8, 10, 17, 18, 19, 20, 21, 23, 24, 26, 27],
+  "figures_total": 4,
+  "tables_total": 7,
+  "figures_inspected": [
+    "Table 4, page 25: rendered as an image at 110 dpi and checked against the text extraction; the 20 rows and the ARQMath-3 columns agree",
+    "Figure 4, page 15: rendered as an image (Task 2 assessor agreement during training)",
+    "Table 1, page 7: read from the text extraction (runs per team and task)",
+    "Table 2, page 9: read from the text extraction (relevance scale for Tasks 1 and 2)"
+  ],
+  "code": {
+    "repo": "https://www.cs.rit.edu/~dprl/ARQMath-backup/Evaluation/%20Scripts%20%26%20Qrels/ARQMath-3/Task2/",
+    "commit": "none: plain web directory; listing dates 2022-06-16 and 2022-06-17; sha256 of each file read is in SOURCES.md",
+    "license": "none found",
+    "files_read": [
+      {"path": "de_duplicate_2022.py", "lines": 137},
+      {"path": "task2_get_results.py", "lines": 72},
+      {"path": "ReadME_Evaluation_Scripts.md", "lines": 25},
+      {"path": "Formulas/README_formulas_V3.0.md (index column layout)", "lines": 93}
+    ]
+  },
+  "excluded": [
+    {"path": "Task 1 and Task 3 evaluation scripts in the same backup", "reason": "not on the code path of the reproduced result (Task 2, ARQMath-3 topics)"},
+    {"path": "Table 4 ARQMath-1 and ARQMath-2 progress-test columns", "reason": "out of scope at express depth; the progress-test runs were not located in the ARQMath-3 Task 2 run folder listing"},
+    {"path": "Sections 4.1, 4.3, 6 and Tables 3, 5, 6, 7", "reason": "Task 1 and Task 3 results, skimmed only"},
+    {"path": "slt_representation_v3.zip and opt_representation_v3.zip", "reason": "deduplication needs only the visual-id column, which the LaTeX index carries"}
+  ],
+  "open_questions": [
+    "Tie-breaking: the prime files keep each run's submitted scores and trec_eval re-sorts by score, breaking ties by document id. The reimplementation must use the same rule; pytrec_eval wraps the trec_eval code, to be confirmed at the baseline stage.",
+    "Topic averaging: task2_get_results.py does not pass -c to trec_eval, so a run is averaged over the topics it returned, not over all 76. Count topics per run.",
+    "The trec_eval version behind the official numbers is not stated in the paper or the README.",
+    "de_duplicate_2022.py orders each topic's formula instances by score, not by submitted rank. A run whose scores disagree with its ranks would be reordered.",
+    "Formula ids absent from latex_representation_v3 are printed and skipped by the script. Count them per run.",
+    "README_formulas_V3.0.md says formulae flagged 'd' in the issue column should not be used in Task 2 results, but the script does not filter them. Check whether any appear in the runs.",
+    "If a run lists the same formula id twice for one topic, the script keeps the later score at the earlier position (dictionary update)."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "passed": true,
+ "failed": [],
+ "corruptions_not_rejected": [],
+ "recomputed": {
+  "primary_endpoint": 0.021734,
+  "D_ci95": [
+   0.0165,
+   0.0275
+  ],
+  "call": "supported, below the 0.05 threshold",
+  "per_team": {
+   "DPRL": 0.042634,
+   "MathDowsers": 0.000624,
+   "approach0": 0.021945
+  },
+  "mechanism_contrast": 0.327067,
+  "mechanism_ci95": [
+   0.2776,
+   0.3766
+  ],
+  "discordant_topics": 25,
+  "visual_ids_mapped": 599947,
+  "table4_rows_within_0.001": 20
+ }
+}

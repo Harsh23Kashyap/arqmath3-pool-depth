@@ -1,0 +1,2 @@
+# Structural numbers that are not results: the license version in source credits.
+4.0

@@ -1,0 +1,83 @@
+{
+ "evidence": "released-output replay",
+ "tolerance_abs": 0.001,
+ "rows": [
+  {
+   "row": "Tangent-S",
+   "file": "Baseline-task2-TangentS-auto-math-p.tsv",
+   "reported": [
+    0.54,
+    0.336,
+    0.511
+   ],
+   "ours": [
+    0.539744,
+    0.336338,
+    0.510526
+   ],
+   "diff": [
+    -0.000256,
+    0.000338,
+    -0.000474
+   ],
+   "within_tolerance": true,
+   "topics_scored": 76,
+   "formula_ids_missing_from_index": 0
+  },
+  {
+   "row": "fusion_alph05",
+   "file": "approach0-task2-fusion_alpha05-manual-both-P.tsv",
+   "reported": [
+    0.72,
+    0.568,
+    0.688
+   ],
+   "ours": [
+    0.720303,
+    0.568397,
+    0.688158
+   ],
+   "diff": [
+    0.000303,
+    0.000397,
+    0.000158
+   ],
+   "within_tolerance": true,
+   "topics_scored": 76,
+   "formula_ids_missing_from_index": 0
+  },
+  {
+   "row": "TangentCFT2ED",
+   "file": "DPRL-Task2-CFTED-auto-math-P.tsv",
+   "reported": [
+    0.694,
+    0.48,
+    0.611
+   ],
+   "ours": [
+    0.694106,
+    0.480016,
+    0.610526
+   ],
+   "diff": [
+    0.000106,
+    1.6e-05,
+    -0.000474
+   ],
+   "within_tolerance": true,
+   "topics_scored": 76,
+   "formula_ids_missing_from_index": 0
+  }
+ ],
+ "ordering_matches": true,
+ "all_within_tolerance": true,
+ "formula_ids_needed_20_runs": 599947,
+ "formula_ids_mapped": 599947,
+ "visual_id_conflicts_across_index_files": 0,
+ "map_seconds": 21.0,
+ "visual_map": {
+  "path": "cache/visual_map_20runs.tsv.gz",
+  "sha256": "b7a8b0e81b04d62066ded9a6721084b6de91ddd4fc4172c8bd5df1102cb9a4e0"
+ },
+ "qrels_topics": 76
+}

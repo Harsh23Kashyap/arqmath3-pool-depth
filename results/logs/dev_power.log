@@ -1,0 +1,38 @@
+{
+ "n_dev": 19,
+ "n_cohort_available": 57,
+ "delta_mean": 0.0006,
+ "delta_sd": 0.0157,
+ "delta_nonzero_topics": 19,
+ "precision_half_width": 0.01,
+ "topics_needed_for_half_width": 10,
+ "per_team_mean_delta": {
+  "approach0": 0.011,
+  "DPRL": 0.02,
+  "MathDowsers": 0.0012,
+  "XYPhoc": -0.0033,
+  "JU_NITS": -0.026
+ },
+ "judged_fraction_mean": {
+  "primary": {
+   "16_25": 0.7973,
+   "26_50": 0.2384
+  },
+  "alternate": {
+   "16_25": 0.5133,
+   "26_50": 0.2275
+  }
+ },
+ "paper_ordering_power": {
+  "fusion_alph05 > TangentCFT2ED": {
+   "dev_mean_diff": 0.056,
+   "dev_sd": 0.157,
+   "topics_needed": 31
+  },
+  "TangentCFT2ED > Tangent-S": {
+   "dev_mean_diff": 0.1547,
+   "dev_sd": 0.1604,
+   "topics_needed": 5
+  }
+ }
+}

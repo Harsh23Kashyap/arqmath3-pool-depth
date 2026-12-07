@@ -1,0 +1,5 @@
+{"step": "start", "t": 0}
+{"step": "visual_map", "ids": 599947, "conflicts": 0, "t": 21.5}
+{"step": "tables", "t": 23.7}
+{"step": "endpoint", "t": 31.7}
+{"step": "done", "t": 32.1}

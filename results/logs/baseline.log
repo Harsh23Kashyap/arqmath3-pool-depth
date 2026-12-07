@@ -1,0 +1,4 @@
+{"all_within_tolerance": true, "ordering_matches": true, "formula_ids_needed_20_runs": 599947, "formula_ids_mapped": 599947, "visual_id_conflicts_across_index_files": 0, "map_seconds": 21.0}
+Tangent-S reported [0.54, 0.336, 0.511] ours [0.539744, 0.336338, 0.510526] within True
+fusion_alph05 reported [0.72, 0.568, 0.688] ours [0.720303, 0.568397, 0.688158] within True
+TangentCFT2ED reported [0.694, 0.48, 0.611] ours [0.694106, 0.480016, 0.610526] within True

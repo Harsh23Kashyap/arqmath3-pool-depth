@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/arqmath3-run-card-DPRL-MathAMR.json"
+exit 0
+PASS run card: DPRL, TangentCFT2ED against MathAMR, data f75c597fc46f
+

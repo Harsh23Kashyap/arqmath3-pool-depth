@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "name": "light: text on paper",
+   "fg": "#1d2125",
+   "bg": "#f6f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light: secondary text on paper",
+   "fg": "#444a51",
+   "bg": "#f6f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted text on paper",
+   "fg": "#5a6068",
+   "bg": "#f6f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light: accent ink on paper",
+   "fg": "#a82466",
+   "bg": "#f6f6f3",
+   "kind": "text"
+  },
+  {
+   "name": "light: outline on paper",
+   "fg": "#80858c",
+   "bg": "#f6f6f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light: judged fill on paper",
+   "fg": "#1d2125",
+   "bg": "#f6f6f3",
+   "kind": "ui"
+  },
+  {
+   "name": "light: text on surface",
+   "fg": "#1d2125",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light: secondary text on surface",
+   "fg": "#444a51",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted text on surface",
+   "fg": "#5a6068",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light: accent ink on surface",
+   "fg": "#a82466",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light: outline on surface",
+   "fg": "#80858c",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light: judged fill on surface",
+   "fg": "#1d2125",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: text on paper",
+   "fg": "#ebeae6",
+   "bg": "#161719",
+   "kind": "text"
+  },
+  {
+   "name": "dark: secondary text on paper",
+   "fg": "#c3c2bd",
+   "bg": "#161719",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text on paper",
+   "fg": "#a5a49f",
+   "bg": "#161719",
+   "kind": "text"
+  },
+  {
+   "name": "dark: accent ink on paper",
+   "fg": "#f08cb3",
+   "bg": "#161719",
+   "kind": "text"
+  },
+  {
+   "name": "dark: outline on paper",
+   "fg": "#7a7e84",
+   "bg": "#161719",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: judged fill on paper",
+   "fg": "#ebeae6",
+   "bg": "#161719",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: text on surface",
+   "fg": "#ebeae6",
+   "bg": "#1f2124",
+   "kind": "text"
+  },
+  {
+   "name": "dark: secondary text on surface",
+   "fg": "#c3c2bd",
+   "bg": "#1f2124",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text on surface",
+   "fg": "#a5a49f",
+   "bg": "#1f2124",
+   "kind": "text"
+  },
+  {
+   "name": "dark: accent ink on surface",
+   "fg": "#f08cb3",
+   "bg": "#1f2124",
+   "kind": "text"
+  },
+  {
+   "name": "dark: outline on surface",
+   "fg": "#7a7e84",
+   "bg": "#1f2124",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: judged fill on surface",
+   "fg": "#ebeae6",
+   "bg": "#1f2124",
+   "kind": "ui"
+  },
+  {
+   "name": "light: export label on accent",
+   "fg": "#ffffff",
+   "bg": "#a82466",
+   "kind": "text"
+  },
+  {
+   "name": "dark: export label on accent",
+   "fg": "#161719",
+   "bg": "#f08cb3",
+   "kind": "text"
+  },
+  {
+   "name": "light: cell lines on judged fill",
+   "fg": "#80858c",
+   "bg": "#1d2125",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: cell lines on judged fill",
+   "fg": "#7a7e84",
+   "bg": "#ebeae6",
+   "kind": "ui"
+  }
+ ]
+}

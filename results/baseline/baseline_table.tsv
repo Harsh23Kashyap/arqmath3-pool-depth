@@ -1,0 +1,4 @@
+row	file	nDCG_reported	nDCG_ours	MAP_reported	MAP_ours	P10_reported	P10_ours
+Tangent-S	Baseline-task2-TangentS-auto-math-p.tsv	0.54	0.539744	0.336	0.336338	0.511	0.510526
+fusion_alph05	approach0-task2-fusion_alpha05-manual-both-P.tsv	0.72	0.720303	0.568	0.568397	0.688	0.688158
+TangentCFT2ED	DPRL-Task2-CFTED-auto-math-P.tsv	0.694	0.694106	0.48	0.480016	0.611	0.610526

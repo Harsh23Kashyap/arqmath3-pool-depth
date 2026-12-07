@@ -1,0 +1,30 @@
+{
+ "primary": {
+  "D": 0.0217,
+  "ci95": [
+   0.0164,
+   0.0275
+  ],
+  "se": 0.0028,
+  "per_team": {
+   "approach0": 0.0219,
+   "DPRL": 0.0426,
+   "MathDowsers": 0.0006
+  },
+  "call": "supported, below the 0.05 threshold",
+  "discordant_topics": 25,
+  "discordant_floor_met": true
+ },
+ "mechanism": {
+  "dJ_16_25": 0.3327,
+  "dJ_26_50": 0.0056,
+  "contrast": 0.3271,
+  "contrast_ci95": [
+   0.2783,
+   0.3783
+  ],
+  "pool_depth_signature": true
+ }
+}
+exit 0
+08:58:50

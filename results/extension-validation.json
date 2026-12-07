@@ -1,0 +1,305 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/run-1/extension.json": "2a9e2897683831c58c0e3318d6f5f86ebc7c45c6f9bce9ef7477a46911c37a8a",
+  "environment/inputs.sha256": "5023cca96b42e409dac489fe5a8f1494d51475223bdb089b8e4f1ec27cae3f51"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "22 inputs match environment/inputs.sha256",
+   "ok": true,
+   "detail": "22 of 22 match"
+  },
+  {
+   "name": "cohort is the seeded sample of non-development topics, listed sorted by id",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort size 25 and n_cohort field",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort disjoint from the 19 development topics",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "76 assessed topics and 11,538 judgments in the qrels",
+   "ok": true,
+   "detail": "76 topics, 11538 judgments"
+  },
+  {
+   "name": "teams follow the protocol rule",
+   "ok": true,
+   "detail": "{'DPRL': 'TangentCFT2ED', 'MathDowsers': 'L8', 'approach0': 'fusion_alph05'}"
+  },
+  {
+   "name": "seed and resample count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary D recomputed",
+   "ok": true,
+   "detail": "record 0.0217, recomputed 0.021734"
+  },
+  {
+   "name": "team contrast DPRL",
+   "ok": true,
+   "detail": "recomputed 0.042634"
+  },
+  {
+   "name": "team contrast MathDowsers",
+   "ok": true,
+   "detail": "recomputed 0.000624"
+  },
+  {
+   "name": "team contrast approach0",
+   "ok": true,
+   "detail": "recomputed 0.021945"
+  },
+  {
+   "name": "identity: D is the mean of the team contrasts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D interval within 0.001 of an independent bootstrap",
+   "ok": true,
+   "detail": "record [0.0164, 0.0275], recomputed [0.0165, 0.0275]"
+  },
+  {
+   "name": "D standard error within 0.0005",
+   "ok": true,
+   "detail": "recomputed 0.0028"
+  },
+  {
+   "name": "discordant topics recomputed",
+   "ok": true,
+   "detail": "recomputed 25 of 25"
+  },
+  {
+   "name": "identity: discordant floor flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary call follows the protocol rule on the recorded numbers",
+   "ok": true,
+   "detail": "recomputed supported, below the 0.05 threshold"
+  },
+  {
+   "name": "mechanism dJ_16_25",
+   "ok": true,
+   "detail": "recomputed 0.332667"
+  },
+  {
+   "name": "mechanism dJ_26_50",
+   "ok": true,
+   "detail": "recomputed 0.005600"
+  },
+  {
+   "name": "mechanism contrast",
+   "ok": true,
+   "detail": "recomputed 0.327067"
+  },
+  {
+   "name": "identity: contrast is dJ_16_25 minus dJ_26_50",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism interval within 0.005 of an independent bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.2776, 0.3766]"
+  },
+  {
+   "name": "pool-depth signature flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "earlier-rule call",
+   "ok": true,
+   "detail": "recomputed tie"
+  },
+  {
+   "name": "D with XYPhoc",
+   "ok": true,
+   "detail": "recomputed -0.000004"
+  },
+  {
+   "name": "XYPhoc contrast",
+   "ok": true,
+   "detail": "recomputed -0.065220"
+  },
+  {
+   "name": "D with XYPhoc interval within 0.001",
+   "ok": true,
+   "detail": "recomputed [-0.0115, 0.0108]"
+  },
+  {
+   "name": "per-run share S, 20 runs",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "per_run_judged_16_25, 20 runs",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "per_run_judged_26_50, 20 runs",
+   "ok": true,
+   "detail": "mismatched: []"
+  },
+  {
+   "name": "paired difference fusion_alph05 > TangentCFT2ED",
+   "ok": true,
+   "detail": "recomputed -0.0160, interval [-0.0758, 0.0442]"
+  },
+  {
+   "name": "paired difference TangentCFT2ED > Tangent-S",
+   "ok": true,
+   "detail": "recomputed 0.1692, interval [0.1068, 0.2323]"
+  },
+  {
+   "name": "Kendall tau-b, nDCG' order against nDCG0 order",
+   "ok": true,
+   "detail": "recomputed 0.9684"
+  },
+  {
+   "name": "Table 4 rows: file, reported values, ours to 6 places, topics, flags",
+   "ok": true,
+   "detail": "mismatched rows: []"
+  },
+  {
+   "name": "Table 4 numbers within 0.001 of the paper, recomputed",
+   "ok": true,
+   "detail": "20 of 20 rows (60 numbers)"
+  },
+  {
+   "name": "identity: table4_within_0.001 count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "visual id conflicts",
+   "ok": true,
+   "detail": "recomputed 0"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two cohort topics",
+   "rejected": true,
+   "failed_checks": [
+    "cohort is the seeded sample of non-development topics, listed sorted by id"
+   ]
+  },
+  {
+   "name": "reorder: swap two runs' shares",
+   "rejected": true,
+   "failed_checks": [
+    "per-run share S, 20 runs"
+   ]
+  },
+  {
+   "name": "score change: D plus 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "primary D recomputed",
+    "identity: D is the mean of the team contrasts"
+   ]
+  },
+  {
+   "name": "score change: one Table 4 nDCG' plus 0.0005",
+   "rejected": true,
+   "failed_checks": [
+    "Table 4 rows: file, reported values, ours to 6 places, topics, flags"
+   ]
+  },
+  {
+   "name": "score change: mechanism dJ_16_25 minus 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "mechanism dJ_16_25",
+    "identity: contrast is dJ_16_25 minus dJ_26_50"
+   ]
+  },
+  {
+   "name": "membership change: a development topic in the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "cohort is the seeded sample of non-development topics, listed sorted by id",
+    "cohort disjoint from the 19 development topics"
+   ]
+  },
+  {
+   "name": "membership change: XYPhoc swapped into the teams",
+   "rejected": true,
+   "failed_checks": [
+    "teams follow the protocol rule"
+   ]
+  },
+  {
+   "name": "label flip: primary call",
+   "rejected": true,
+   "failed_checks": [
+    "primary call follows the protocol rule on the recorded numbers"
+   ]
+  },
+  {
+   "name": "label flip: pool-depth signature",
+   "rejected": true,
+   "failed_checks": [
+    "pool-depth signature flag"
+   ]
+  },
+  {
+   "name": "label flip: one Table 4 within_0.001 flag",
+   "rejected": true,
+   "failed_checks": [
+    "Table 4 rows: file, reported values, ours to 6 places, topics, flags",
+    "identity: table4_within_0.001 count"
+   ]
+  },
+  {
+   "name": "hash change: one pinned input digest altered",
+   "rejected": true,
+   "failed_checks": [
+    "latex_representation_v3.zip"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.021734,
+  "D_ci95": [
+   0.0165,
+   0.0275
+  ],
+  "call": "supported, below the 0.05 threshold",
+  "per_team": {
+   "DPRL": 0.042634,
+   "MathDowsers": 0.000624,
+   "approach0": 0.021945
+  },
+  "mechanism_contrast": 0.327067,
+  "mechanism_ci95": [
+   0.2776,
+   0.3766
+  ],
+  "discordant_topics": 25,
+  "visual_ids_mapped": 599947,
+  "table4_rows_within_0.001": 20
+ },
+ "notes": [
+  "Bootstrap intervals come from this validator's own resampling with the protocol seed, so they are compared within a tolerance, not exactly.",
+  "PROTOCOL.md says topics whose list is shorter than the window are skipped. Read as 'ends before the window's last rank', 4 of 20 runs (xy7o4, xy5, xy5IDF, formulaL) did not match the recorded 26 to 50 fractions; read as 'ends before the window's first rank', with the fraction over the ranks present, all 20 match. The validator uses the second reading. The 13 team runs and the mechanism numbers are the same under both. Table 4 averages over topics with at least one judged item.",
+  "Rank windows are read from the full list in dedup order (stable score sort, ties in file order), as PROTOCOL.md defines the full list. A first draft of this validator used trec_eval's tie order (descending document id) for the windows; that did not reproduce the recorded judged fractions (largest per-run gap 0.096, JU_NITS formulaS) and gave a mechanism contrast of 0.3171 with interval 0.266 to 0.3684, still above the 0.10 threshold."
+ ]
+}

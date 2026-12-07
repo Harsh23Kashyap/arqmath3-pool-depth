@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Pool depth and nDCG′ in ARQMath-3 formula search</title>
+  <meta name="description" content="An independent study of the ARQMath-3 overview: Table 4 rescored from the released runs, and a test of whether alternate runs lean more on dropping unjudged formulae than their team's primary run.">
+  <script type="module" crossorigin src="/arqmath3-pool-depth/assets/main-DWWi9gcQ.js"></script>
+  <link rel="stylesheet" crossorigin href="/arqmath3-pool-depth/assets/main-DLWKlgjb.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="wordmark">Pool depth and nDCG′ in ARQMath-3 formula search</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded, and the page shows no numbers without them.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="title">
+        <div class="lead-text">
+          <h1 id="title">Do alternate runs lean more on dropping unjudged formulae?</h1>
+          <p class="lede">In ARQMath-3 formula search, assessors judged each team's primary run deeper than its alternate runs, and nDCG′ removes unjudged formulae before scoring. We asked whether an alternate run's nDCG′ owes more to that removal than its own team's primary run's does.</p>
+          <h2>Our finding on 25 topics</h2>
+          <p data-claim="C1"></p>
+          <p data-claim="C2"></p>
+          <h2>Control: each team's primary run on the same 25 topics</h2>
+          <p data-claim="C5"></p>
+          <p><a class="action" href="#bench">Open the run bench</a></p>
+        </div>
+        <figure class="lead-example" aria-labelledby="example-h">
+          <h2 id="example-h">Saved example: DPRL's primary run against its alternate MathAMR</h2>
+          <div id="lead-strips" class="strips"></div>
+          <figcaption>Each strip is one run's judged fraction over the 25 topics, for ranks 16 to 25 and then ranks 26 to 50. The ink rule between rank 25 and rank 26 marks where primary-run judging stopped.</figcaption>
+        </figure>
+      </section>
+
+      <div class="halves">
+        <section class="half" aria-labelledby="paper-h">
+          <h2 id="paper-h">The paper: ARQMath-3 Task 2, Table 4 on 76 topics</h2>
+          <h3>What it set out to do</h3>
+          <p>The overview reports the third ARQMath lab at CLEF: its tasks, how the organizers built the judgment pools, and every team's scores. Task 2 is formula search. For a formula taken from a math question, a system returns a ranked list of formulae from the collection, and Table 4 gives each run's nDCG′, MAP′ and P′@10.</p>
+          <h3>Method in plain terms</h3>
+          <p>Teams submitted one ranked list per topic for each run. Assessors judged a pool built from the top of every run, deeper for a team's primary run than for its alternates. Runs were then scored over visually distinct formulae with measures that drop unjudged formulae from each list before scoring.</p>
+          <h3>What we reproduced and how close we came</h3>
+          <p data-claim="C8"></p>
+          <p data-claim="C9"></p>
+          <p data-claim="C10"></p>
+        </section>
+
+        <section class="half" aria-labelledby="study-h">
+          <h2 id="study-h">Our study on 25 evaluation topics</h2>
+          <h3>The measure</h3>
+          <p>A run's share is the part of its nDCG′ that disappears when unjudged formulae stay in place with zero gain. D is the mean over the teams of the alternates' mean share minus the primary's share.</p>
+          <h3>Result: 13 runs from 3 teams</h3>
+          <p data-claim="C1"></p>
+          <p data-claim="C2"></p>
+          <p data-claim="C4"></p>
+          <h3>Caveats: when the rule was set, and XYPhoc as a fourth team</h3>
+          <p data-claim="C3"></p>
+          <h3>Mechanism: ranks 16 to 25 against ranks 26 to 50, in two tie orders</h3>
+          <p data-claim="C6"></p>
+          <p data-claim="C7"></p>
+          <h3>Table 4 orderings: all 20 runs on the same 25 topics</h3>
+          <p data-claim="C11"></p>
+          <p data-claim="C12"></p>
+        </section>
+      </div>
+
+      <section id="bench" class="bench" aria-labelledby="bench-h">
+        <h2 id="bench-h">Run bench: 13 runs from 3 teams on 25 topics</h2>
+        <p class="intro">Pick a team, read each run's share and judged fractions, compare one alternate with the team's primary run, and export the comparison as a run card that the bundled checker accepts.</p>
+        <div class="bench-grid">
+          <div class="bench-main">
+            <fieldset id="teams" class="teams">
+              <legend>Team</legend>
+            </fieldset>
+            <div class="play" id="play-controls">
+              <button id="play" type="button">Step through the teams</button>
+              <button id="pause" type="button">Pause</button>
+              <button id="reset" type="button">Reset</button>
+              <p id="playstate" class="muted" aria-live="polite">paused</p>
+            </div>
+            <h3 id="ledger-title">Runs</h3>
+            <ul id="ledger" class="ledger"></ul>
+          </div>
+          <div class="bench-side">
+            <div class="compare">
+              <h3>Compare one alternate with the primary</h3>
+              <label for="compare">Alternate run</label>
+              <select id="compare"></select>
+              <div id="compare-result" aria-live="polite"></div>
+              <button id="export" type="button">Export run card</button>
+              <p id="export-status" class="muted" role="status"></p>
+            </div>
+          </div>
+        </div>
+        <figure id="chart" class="chart" aria-labelledby="chart-h">
+          <h3 id="chart-h">D on the 25 topics: 3 teams, and with XYPhoc as a fourth, against the 0.05 threshold</h3>
+          <div id="chart-rows"></div>
+          <figcaption>Bars are 95% intervals from topic resamples; ticks are point values. The solid rule is 0 and the dashed rule is the 0.05 the protocol set for a material effect. Team contrasts have no intervals of their own.</figcaption>
+        </figure>
+      </section>
+
+      <section class="more" aria-labelledby="more-h">
+        <h2 id="more-h">Methods, evidence and sources</h2>
+        <details id="methods">
+          <summary>Methods and limits</summary>
+          <p data-claim="C15"></p>
+          <p data-claim="C16"></p>
+          <p>The bootstrap resamples topics only, with runs and teams held fixed; the interval does not cover other teams, labs or pool depths. A primary run is also the team's chosen configuration, so the gap between primary and alternates mixes pool depth with run choice.</p>
+        </details>
+        <details>
+          <summary>Evidence labels and checks</summary>
+          <p data-claim="C13"></p>
+          <p data-claim="C14"></p>
+          <p>The run numbers carry the label separately implemented local validation, the pre-seal baseline is a released-output replay, the second run is a clean rerun, and the seal and the scope are locally frozen. No result is fresh reproduced, because no new environment was built.</p>
+        </details>
+        <details>
+          <summary>Not run</summary>
+          <p data-claim="C17"></p>
+          <p>The released files also do not say which XYPhoc run was pooled as primary, or whether fusion02_ctx was manual or automatic.</p>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul class="sources">
+            <li><a href="https://ceur-ws.org/Vol-3180/paper-01.pdf">Overview of ARQMath-3, CEUR-WS Vol-3180 paper-01</a> by Behrooz Mansouri, Vít Novotný, Anurag Agarwal, Douglas W. Oard and Richard Zanibbi, under CC BY 4.0.</li>
+            <li><a href="https://www.cs.rit.edu/~dprl/ARQMath-backup/">ARQMath backup</a>: the released Task 2 runs, official judgments and formula index. No license statement was found, so they were used locally and are not redistributed here.</li>
+            <li><a href="https://github.com/terrierteam/pytrec_eval">pytrec_eval-terrier</a>, the scorer, under the MIT License.</li>
+            <li>Design passes follow <a href="https://heydamir.design/unslop">Unslop</a> by Damir Sokolovsky, under CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Overview of ARQMath-3: Third CLEF Lab on Answer Retrieval for Questions on Math; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/arqmath3-pool-depth">Source and supplied research evidence</a></p></body>
+</html>
