@@ -1,5 +1,7 @@
 # Pool depth and nDCG′ in ARQMath-3 formula search
 
+[Study website](https://harsh23kashyap.github.io/arqmath3-pool-depth/)
+
 An independent rescoring of Table 4 of "Overview of ARQMath-3 (2022): Third CLEF Lab on Answer Retrieval for Questions on Math" (Mansouri, Novotný, Agarwal, Oard and Zanibbi, CEUR-WS Vol-3180 paper-01), plus one sealed follow-up measurement on the released Task 2 runs, and a static site that shows both.
 
 ## The question
