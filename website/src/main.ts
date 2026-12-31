@@ -136,25 +136,36 @@ function renderChart(data: PoolData): void {
   rows.append(axis);
 }
 
-function start(): void {
+const retry = document.querySelector<HTMLButtonElement>("#retry")!;
+
+async function start(retrying = false): Promise<void> {
+  if (retrying) retry.setAttribute("aria-disabled", "true");
   status.setAttribute("aria-busy", "true");
   status.textContent = "Loading saved results";
-  errorBox.hidden = true;
+  if (!retrying) errorBox.hidden = true;
   app.hidden = true;
-  loadData()
-    .then((data) => {
-      if (!isPoolData(data)) throw new Error("unexpected data shape");
-      render(data);
-      app.hidden = false;
-      app.setAttribute("data-ready", "");
-      status.setAttribute("aria-busy", "false");
-      status.textContent = "Saved results loaded";
-    })
-    .catch(() => {
-      status.setAttribute("aria-busy", "false");
-      status.textContent = "";
-      errorBox.hidden = false;
-    });
+  try {
+    const data = await loadData();
+    if (!isPoolData(data)) throw new Error("unexpected data shape");
+    render(data);
+    app.hidden = false;
+    app.setAttribute("data-ready", "");
+    status.setAttribute("aria-busy", "false");
+    status.textContent = "Saved results loaded";
+    const focusResults = document.activeElement === retry;
+    errorBox.hidden = true;
+    if (focusResults) {
+      const heading = document.querySelector<HTMLElement>("#title")!;
+      heading.tabIndex = -1;
+      heading.focus();
+    }
+  } catch {
+    status.setAttribute("aria-busy", "false");
+    status.textContent = "";
+    errorBox.hidden = false;
+  } finally {
+    retry.removeAttribute("aria-disabled");
+  }
 }
 
 let playback: Playback | undefined;
@@ -290,5 +301,7 @@ function render(data: PoolData): void {
   selectTeam(state.team);
 }
 
-document.querySelector("#retry")!.addEventListener("click", () => start());
-start();
+retry.addEventListener("click", () => {
+  if (retry.getAttribute("aria-disabled") !== "true") void start(true);
+});
+void start();
