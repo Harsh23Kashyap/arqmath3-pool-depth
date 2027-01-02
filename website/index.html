@@ -31,14 +31,17 @@
     <div id="app" hidden>
       <section class="lead" aria-labelledby="title">
         <div class="lead-text">
-          <h1 id="title">Do alternate runs lean more on dropping unjudged formulae?</h1>
-          <p class="lede">In ARQMath-3 formula search, assessors judged each team's primary run deeper than its alternate runs, and nDCG′ removes unjudged formulae before scoring. We asked whether an alternate run's nDCG′ owes more to that removal than its own team's primary run's does.</p>
+          <h1 id="title">How much does dropping unjudged formulas change scores?</h1>
+          <p>Across 25 topics and three teams, dropping unjudged formulas accounted for <strong>2.17 percentage points more</strong> of the score in alternate runs than in primary runs. That difference was below the study’s 5-point threshold.</p>
+          <p><a class="action" href="#bench">Compare scores on a saved run</a></p>
+          <details>
+            <summary>See the paired result and primary-run control</summary>
           <h2>Our finding on 25 topics</h2>
           <p data-claim="C1"></p>
           <p data-claim="C2"></p>
           <h2>Control: each team's primary run on the same 25 topics</h2>
           <p data-claim="C5"></p>
-          <p><a class="action" href="#bench">Open the run bench</a></p>
+          </details>
         </div>
         <figure class="lead-example" aria-labelledby="example-h">
           <h2 id="example-h">Saved example: DPRL's primary run against its alternate MathAMR</h2>
@@ -79,7 +82,7 @@
         </section>
       </div>
 
-      <section id="bench" class="bench" aria-labelledby="bench-h">
+      <section id="bench" class="bench" aria-labelledby="bench-h" tabindex="-1">
         <h2 id="bench-h">Run bench: 13 runs from 3 teams on 25 topics</h2>
         <p class="intro">Pick a team, read each run's share and judged fractions, compare one alternate with the team's primary run, and export the comparison as a run card that the bundled checker accepts.</p>
         <div class="bench-grid">
